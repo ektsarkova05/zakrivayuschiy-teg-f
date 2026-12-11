@@ -1,5 +1,7 @@
 # Закрывающий тег
 
+[Открыть сайт на GitHub Pages](https://ektsarkova05.github.io/zakrivayuschiy-teg-f/)
+
 [Репозиторий проекта](https://github.com/ektsarkova05/zakrivayuschiy-teg-f)
 
 Восемь карточек о первых шагах в вёрстке. На каждой можно поставить лайк, нажав на сердце или кнопку Like. Кнопка «Сохранить на память» открывает диалоговое окно.
