@@ -4,6 +4,9 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Закрывающий тег</title>
+    <link rel="icon" href="./images/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="./svg/favicon.svg" type="image/svg+xml" sizes="any" />
+    <link rel="apple-touch-icon" href="./images/apple-touch-icon.png" sizes="180x180" />
     <link rel="stylesheet" href="./fonts/fonts.css" />
     <link rel="stylesheet" href="./styles/variables.css" />
     <link rel="stylesheet" href="./styles/globals.css" />
@@ -11,8 +14,227 @@
     <link rel="stylesheet" href="./styles/animations.css" />
   </head>
   <body class="page">
-    <header class="header"></header>
-    <main></main>
+    <header class="header content-width">
+      <p class="header__logo">&lt;/HTML&gt;</p>
+      <h1 class="header__title">Закрывающий тег</h1>
+    </header>
+    <main class="main content-width">
+      <article class="card">
+        <h2 class="card__title">Фритрек и нулевой спринт: Подготовка к работе</h2>
+        <div class="card__picture">
+          <img class="card__image card__image_code" src="./images/code.png" alt="Ретрокомпьютер с символом кода на экране у ночного окна" />
+          <span class="card__label">Любопытство</span>
+        </div>
+        <div class="card__content">
+          <p>Это было самое начало пути. На этом этапе важно было проникнуться основами и настроиться на учёбу. И, возможно, подумать, как новые знания могут повлиять на ваше будущее.</p>
+          <p>Мне хотелось поскорее что-нибудь поменять на странице своими руками. Помню, как заменила цвет в CSS и несколько раз обновила страницу. Просто потому, что могла.</p>
+          <div class="card__actions">
+            <button class="card__icon-button" type="button" aria-label="Нравится">
+              <svg class="like-icon" xmlns="http://www.w3.org/2000/svg" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true">
+                <g class="heart">
+                  <path class="contour" fill="var(--contour-color)" transform="translate(6 6)" d="M 6 0 L 3 0 L 3 3 L 6 3 L 6 0 Z M 9 0 L 6 0 L 6 3 L 9 3 L 9 0 Z M 3 3 L 0 3 L 0 6 L 3 6 L 3 3 Z M 3 6 L 0 6 L 0 9 L 3 9 L 3 6 Z M 3 9 L 0 9 L 0 12 L 3 12 L 3 9 Z M 12 0 L 9 0 L 9 3 L 12 3 L 12 0 Z M 6 12 L 3 12 L 3 15 L 6 15 L 6 12 Z M 9 15 L 6 15 L 6 18 L 9 18 L 9 15 Z M 12 18 L 9 18 L 9 21 L 12 21 L 12 18 Z M 21 0 L 24 0 L 24 3 L 21 3 L 21 0 Z M 18 0 L 21 0 L 21 3 L 18 3 L 18 0 Z M 24 3 L 27 3 L 27 6 L 24 6 L 24 3 Z M 24 6 L 27 6 L 27 9 L 24 9 L 24 6 Z M 24 9 L 27 9 L 27 12 L 24 12 L 24 9 Z M 15 0 L 18 0 L 18 3 L 15 3 L 15 0 Z M 21 12 L 24 12 L 24 15 L 21 15 L 21 12 Z M 18 15 L 21 15 L 21 18 L 18 18 L 18 15 Z M 15 18 L 18 18 L 18 21 L 15 21 L 15 18 Z M 15 21 L 12 21 L 12 24 L 15 24 L 15 21 Z M 15 3 L 12 3 L 12 6 L 15 6 L 15 3 Z" />
+                  <path class="main-body" fill="transparent" transform="translate(9 9)" d="M 3 0 L 0 0 L 0 3 L 3 3 L 3 0 Z M 6 3 L 3 3 L 3 6 L 6 6 L 6 3 Z M 9 0 L 6 0 L 6 3 L 9 3 L 9 0 Z M 3 6 L 0 6 L 0 9 L 3 9 L 3 6 Z M 6 6 L 3 6 L 3 9 L 6 9 L 6 6 Z M 6 9 L 3 9 L 3 12 L 6 12 L 6 9 Z M 9 3 L 6 3 L 6 6 L 9 6 L 9 3 Z M 9 12 L 6 12 L 6 15 L 9 15 L 9 12 Z M 9 9 L 6 9 L 6 12 L 9 12 L 9 9 Z M 18 0 L 21 0 L 21 3 L 18 3 L 18 0 Z M 15 0 L 18 0 L 18 3 L 15 3 L 15 0 Z M 18 3 L 21 3 L 21 6 L 18 6 L 18 3 Z M 15 3 L 18 3 L 18 6 L 15 6 L 15 3 Z M 12 0 L 15 0 L 15 3 L 12 3 L 12 0 Z M 18 6 L 21 6 L 21 9 L 18 9 L 18 6 Z M 15 6 L 18 6 L 18 9 L 15 9 L 15 6 Z M 15 9 L 18 9 L 18 12 L 15 12 L 15 9 Z M 12 3 L 15 3 L 15 6 L 12 6 L 12 3 Z M 12 12 L 15 12 L 15 15 L 12 15 L 12 12 Z M 12 9 L 15 9 L 15 12 L 12 12 L 12 9 Z M 12 12 L 9 12 L 9 15 L 12 15 L 12 12 Z M 12 15 L 9 15 L 9 18 L 12 18 L 12 15 Z" />
+                  <path class="core" fill="transparent" transform="translate(15 12)" d="M 3 3 L 0 3 L 0 6 L 3 6 L 3 3 Z M 6 3 L 9 3 L 9 6 L 6 6 L 6 3 Z M 6 3 L 3 3 L 3 6 L 6 6 L 6 3 Z M 6 0 L 3 0 L 3 3 L 6 3 L 6 0 Z M 6 6 L 3 6 L 3 9 L 6 9 L 6 6 Z" />
+                </g>
+                <path class="sparks" fill="var(--animation-fill-color)" d="M 36 13 L 39 13 L 39 16 L 36 16 L 36 13 Z M 27 27 L 30 27 L 30 30 L 27 30 L 27 27 Z M 18 33 L 21 33 L 21 36 L 18 36 L 18 33 Z M 9 27 L 12 27 L 12 30 L 9 30 L 9 27 Z M 24 0 L 27 0 L 27 3 L 24 3 L 24 0 Z M 33 3 L 36 3 L 36 6 L 33 6 L 33 3 Z M 3 3 L 6 3 L 6 6 L 3 6 L 3 3 Z M 12 0 L 15 0 L 15 3 L 12 3 L 12 0 Z M 0 13 L 3 13 L 3 16 L 0 16 L 0 13 Z" />
+              </svg>
+            </button>
+            <button class="button card__like-button" type="button"><span class="button__text">Like</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <h2 class="card__title">1 спринт: Я — чистый лист</h2>
+        <div class="card__picture">
+          <img class="card__image card__image_editor" src="./images/editor.png" alt="Мигающий курсор в пустом редакторе и скомканные черновики" />
+          <span class="card__label">Растерянность</span>
+        </div>
+        <div class="card__content">
+          <p>На первых этапах мы работали со страхами и сомнениями, которые часто испытывают новички. Один из них — страх перед чистым листом. Это, конечно же, намного сложнее, чем боязнь куска бумаги. Часто за этим ощущением скрываются более глубокие вопросы: с чего начать? а вдруг будет слишком сложно? что, если я не справлюсь?</p>
+          <p>Я открыла макет, посмотрела на него целиком и… закрыла. Со второй попытки решила, что для начала мне хватит одного заголовка. А под ним уже хотелось написать что-нибудь ещё.</p>
+          <div class="card__actions">
+            <button class="card__icon-button" type="button" aria-label="Нравится">
+              <svg class="like-icon" xmlns="http://www.w3.org/2000/svg" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true">
+                <g class="heart">
+                  <path class="contour" fill="var(--contour-color)" transform="translate(6 6)" d="M 6 0 L 3 0 L 3 3 L 6 3 L 6 0 Z M 9 0 L 6 0 L 6 3 L 9 3 L 9 0 Z M 3 3 L 0 3 L 0 6 L 3 6 L 3 3 Z M 3 6 L 0 6 L 0 9 L 3 9 L 3 6 Z M 3 9 L 0 9 L 0 12 L 3 12 L 3 9 Z M 12 0 L 9 0 L 9 3 L 12 3 L 12 0 Z M 6 12 L 3 12 L 3 15 L 6 15 L 6 12 Z M 9 15 L 6 15 L 6 18 L 9 18 L 9 15 Z M 12 18 L 9 18 L 9 21 L 12 21 L 12 18 Z M 21 0 L 24 0 L 24 3 L 21 3 L 21 0 Z M 18 0 L 21 0 L 21 3 L 18 3 L 18 0 Z M 24 3 L 27 3 L 27 6 L 24 6 L 24 3 Z M 24 6 L 27 6 L 27 9 L 24 9 L 24 6 Z M 24 9 L 27 9 L 27 12 L 24 12 L 24 9 Z M 15 0 L 18 0 L 18 3 L 15 3 L 15 0 Z M 21 12 L 24 12 L 24 15 L 21 15 L 21 12 Z M 18 15 L 21 15 L 21 18 L 18 18 L 18 15 Z M 15 18 L 18 18 L 18 21 L 15 21 L 15 18 Z M 15 21 L 12 21 L 12 24 L 15 24 L 15 21 Z M 15 3 L 12 3 L 12 6 L 15 6 L 15 3 Z" />
+                  <path class="main-body" fill="transparent" transform="translate(9 9)" d="M 3 0 L 0 0 L 0 3 L 3 3 L 3 0 Z M 6 3 L 3 3 L 3 6 L 6 6 L 6 3 Z M 9 0 L 6 0 L 6 3 L 9 3 L 9 0 Z M 3 6 L 0 6 L 0 9 L 3 9 L 3 6 Z M 6 6 L 3 6 L 3 9 L 6 9 L 6 6 Z M 6 9 L 3 9 L 3 12 L 6 12 L 6 9 Z M 9 3 L 6 3 L 6 6 L 9 6 L 9 3 Z M 9 12 L 6 12 L 6 15 L 9 15 L 9 12 Z M 9 9 L 6 9 L 6 12 L 9 12 L 9 9 Z M 18 0 L 21 0 L 21 3 L 18 3 L 18 0 Z M 15 0 L 18 0 L 18 3 L 15 3 L 15 0 Z M 18 3 L 21 3 L 21 6 L 18 6 L 18 3 Z M 15 3 L 18 3 L 18 6 L 15 6 L 15 3 Z M 12 0 L 15 0 L 15 3 L 12 3 L 12 0 Z M 18 6 L 21 6 L 21 9 L 18 9 L 18 6 Z M 15 6 L 18 6 L 18 9 L 15 9 L 15 6 Z M 15 9 L 18 9 L 18 12 L 15 12 L 15 9 Z M 12 3 L 15 3 L 15 6 L 12 6 L 12 3 Z M 12 12 L 15 12 L 15 15 L 12 15 L 12 12 Z M 12 9 L 15 9 L 15 12 L 12 12 L 12 9 Z M 12 12 L 9 12 L 9 15 L 12 15 L 12 12 Z M 12 15 L 9 15 L 9 18 L 12 18 L 12 15 Z" />
+                  <path class="core" fill="transparent" transform="translate(15 12)" d="M 3 3 L 0 3 L 0 6 L 3 6 L 3 3 Z M 6 3 L 9 3 L 9 6 L 6 6 L 6 3 Z M 6 3 L 3 3 L 3 6 L 6 6 L 6 3 Z M 6 0 L 3 0 L 3 3 L 6 3 L 6 0 Z M 6 6 L 3 6 L 3 9 L 6 9 L 6 6 Z" />
+                </g>
+                <path class="sparks" fill="var(--animation-fill-color)" d="M 36 13 L 39 13 L 39 16 L 36 16 L 36 13 Z M 27 27 L 30 27 L 30 30 L 27 30 L 27 27 Z M 18 33 L 21 33 L 21 36 L 18 36 L 18 33 Z M 9 27 L 12 27 L 12 30 L 9 30 L 9 27 Z M 24 0 L 27 0 L 27 3 L 24 3 L 24 0 Z M 33 3 L 36 3 L 36 6 L 33 6 L 33 3 Z M 3 3 L 6 3 L 6 6 L 3 6 L 3 3 Z M 12 0 L 15 0 L 15 3 L 12 3 L 12 0 Z M 0 13 L 3 13 L 3 16 L 0 16 L 0 13 Z" />
+              </svg>
+            </button>
+            <button class="button card__like-button" type="button"><span class="button__text">Like</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <h2 class="card__title">1 спринт: А если не получится?</h2>
+        <div class="card__picture">
+          <img class="card__image card__image_success" src="./images/success.png" alt="Зелёная галочка на экране ноутбука и рыжий кот на балконе" />
+          <span class="card__label">Выдохнула</span>
+        </div>
+        <div class="card__content">
+          <p>Первый проект — позади! Но это всё ещё самое начало пути. Радость могла быстро померкнуть и смениться ожиданием провала. Или вы, наоборот, могли вдохновиться успехами и поверить в себя.</p>
+          <p>Когда закончила первый проект, я ещё долго прокручивала страницу вверх и вниз. Искала, что забыла поправить, а потом поймала себя на мысли, что просто любуюсь.</p>
+          <div class="card__actions">
+            <button class="card__icon-button" type="button" aria-label="Нравится">
+              <svg class="like-icon" xmlns="http://www.w3.org/2000/svg" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true">
+                <g class="heart">
+                  <path class="contour" fill="var(--contour-color)" transform="translate(6 6)" d="M 6 0 L 3 0 L 3 3 L 6 3 L 6 0 Z M 9 0 L 6 0 L 6 3 L 9 3 L 9 0 Z M 3 3 L 0 3 L 0 6 L 3 6 L 3 3 Z M 3 6 L 0 6 L 0 9 L 3 9 L 3 6 Z M 3 9 L 0 9 L 0 12 L 3 12 L 3 9 Z M 12 0 L 9 0 L 9 3 L 12 3 L 12 0 Z M 6 12 L 3 12 L 3 15 L 6 15 L 6 12 Z M 9 15 L 6 15 L 6 18 L 9 18 L 9 15 Z M 12 18 L 9 18 L 9 21 L 12 21 L 12 18 Z M 21 0 L 24 0 L 24 3 L 21 3 L 21 0 Z M 18 0 L 21 0 L 21 3 L 18 3 L 18 0 Z M 24 3 L 27 3 L 27 6 L 24 6 L 24 3 Z M 24 6 L 27 6 L 27 9 L 24 9 L 24 6 Z M 24 9 L 27 9 L 27 12 L 24 12 L 24 9 Z M 15 0 L 18 0 L 18 3 L 15 3 L 15 0 Z M 21 12 L 24 12 L 24 15 L 21 15 L 21 12 Z M 18 15 L 21 15 L 21 18 L 18 18 L 18 15 Z M 15 18 L 18 18 L 18 21 L 15 21 L 15 18 Z M 15 21 L 12 21 L 12 24 L 15 24 L 15 21 Z M 15 3 L 12 3 L 12 6 L 15 6 L 15 3 Z" />
+                  <path class="main-body" fill="transparent" transform="translate(9 9)" d="M 3 0 L 0 0 L 0 3 L 3 3 L 3 0 Z M 6 3 L 3 3 L 3 6 L 6 6 L 6 3 Z M 9 0 L 6 0 L 6 3 L 9 3 L 9 0 Z M 3 6 L 0 6 L 0 9 L 3 9 L 3 6 Z M 6 6 L 3 6 L 3 9 L 6 9 L 6 6 Z M 6 9 L 3 9 L 3 12 L 6 12 L 6 9 Z M 9 3 L 6 3 L 6 6 L 9 6 L 9 3 Z M 9 12 L 6 12 L 6 15 L 9 15 L 9 12 Z M 9 9 L 6 9 L 6 12 L 9 12 L 9 9 Z M 18 0 L 21 0 L 21 3 L 18 3 L 18 0 Z M 15 0 L 18 0 L 18 3 L 15 3 L 15 0 Z M 18 3 L 21 3 L 21 6 L 18 6 L 18 3 Z M 15 3 L 18 3 L 18 6 L 15 6 L 15 3 Z M 12 0 L 15 0 L 15 3 L 12 3 L 12 0 Z M 18 6 L 21 6 L 21 9 L 18 9 L 18 6 Z M 15 6 L 18 6 L 18 9 L 15 9 L 15 6 Z M 15 9 L 18 9 L 18 12 L 15 12 L 15 9 Z M 12 3 L 15 3 L 15 6 L 12 6 L 12 3 Z M 12 12 L 15 12 L 15 15 L 12 15 L 12 12 Z M 12 9 L 15 9 L 15 12 L 12 12 L 12 9 Z M 12 12 L 9 12 L 9 15 L 12 15 L 12 12 Z M 12 15 L 9 15 L 9 18 L 12 18 L 12 15 Z" />
+                  <path class="core" fill="transparent" transform="translate(15 12)" d="M 3 3 L 0 3 L 0 6 L 3 6 L 3 3 Z M 6 3 L 9 3 L 9 6 L 6 6 L 6 3 Z M 6 3 L 3 3 L 3 6 L 6 6 L 6 3 Z M 6 0 L 3 0 L 3 3 L 6 3 L 6 0 Z M 6 6 L 3 6 L 3 9 L 6 9 L 6 6 Z" />
+                </g>
+                <path class="sparks" fill="var(--animation-fill-color)" d="M 36 13 L 39 13 L 39 16 L 36 16 L 36 13 Z M 27 27 L 30 27 L 30 30 L 27 30 L 27 27 Z M 18 33 L 21 33 L 21 36 L 18 36 L 18 33 Z M 9 27 L 12 27 L 12 30 L 9 30 L 9 27 Z M 24 0 L 27 0 L 27 3 L 24 3 L 24 0 Z M 33 3 L 36 3 L 36 6 L 33 6 L 33 3 Z M 3 3 L 6 3 L 6 6 L 3 6 L 3 3 Z M 12 0 L 15 0 L 15 3 L 12 3 L 12 0 Z M 0 13 L 3 13 L 3 16 L 0 16 L 0 13 Z" />
+              </svg>
+            </button>
+            <button class="button card__like-button" type="button"><span class="button__text">Like</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <h2 class="card__title">2 спринт: Погоня за идеалом</h2>
+        <div class="card__picture">
+          <img class="card__image card__image_pixels" src="./images/pixels.png" alt="Лупа увеличивает отдельные пиксели красного сердца" />
+          <span class="card__label">Ещё пиксель</span>
+        </div>
+        <div class="card__content">
+          <p>На этом этапе вы уже достаточно разбирались в основах вёрстки, чтобы понять, как много ещё впереди. Вы могли попытаться погнаться за идеалом и понять, что он недостижим. А, может, вы вовсе и не подвержены перфекционизму и вместо того, чтобы сделать идеально, старались просто сделать.</p>
+          <p>У меня появился любимый способ затянуть сдачу работы — двигать один и тот же блок на пиксель туда и обратно. Теперь стараюсь сначала проверить, что будет с ним на узком экране.</p>
+          <div class="card__actions">
+            <button class="card__icon-button" type="button" aria-label="Нравится">
+              <svg class="like-icon" xmlns="http://www.w3.org/2000/svg" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true">
+                <g class="heart">
+                  <path class="contour" fill="var(--contour-color)" transform="translate(6 6)" d="M 6 0 L 3 0 L 3 3 L 6 3 L 6 0 Z M 9 0 L 6 0 L 6 3 L 9 3 L 9 0 Z M 3 3 L 0 3 L 0 6 L 3 6 L 3 3 Z M 3 6 L 0 6 L 0 9 L 3 9 L 3 6 Z M 3 9 L 0 9 L 0 12 L 3 12 L 3 9 Z M 12 0 L 9 0 L 9 3 L 12 3 L 12 0 Z M 6 12 L 3 12 L 3 15 L 6 15 L 6 12 Z M 9 15 L 6 15 L 6 18 L 9 18 L 9 15 Z M 12 18 L 9 18 L 9 21 L 12 21 L 12 18 Z M 21 0 L 24 0 L 24 3 L 21 3 L 21 0 Z M 18 0 L 21 0 L 21 3 L 18 3 L 18 0 Z M 24 3 L 27 3 L 27 6 L 24 6 L 24 3 Z M 24 6 L 27 6 L 27 9 L 24 9 L 24 6 Z M 24 9 L 27 9 L 27 12 L 24 12 L 24 9 Z M 15 0 L 18 0 L 18 3 L 15 3 L 15 0 Z M 21 12 L 24 12 L 24 15 L 21 15 L 21 12 Z M 18 15 L 21 15 L 21 18 L 18 18 L 18 15 Z M 15 18 L 18 18 L 18 21 L 15 21 L 15 18 Z M 15 21 L 12 21 L 12 24 L 15 24 L 15 21 Z M 15 3 L 12 3 L 12 6 L 15 6 L 15 3 Z" />
+                  <path class="main-body" fill="transparent" transform="translate(9 9)" d="M 3 0 L 0 0 L 0 3 L 3 3 L 3 0 Z M 6 3 L 3 3 L 3 6 L 6 6 L 6 3 Z M 9 0 L 6 0 L 6 3 L 9 3 L 9 0 Z M 3 6 L 0 6 L 0 9 L 3 9 L 3 6 Z M 6 6 L 3 6 L 3 9 L 6 9 L 6 6 Z M 6 9 L 3 9 L 3 12 L 6 12 L 6 9 Z M 9 3 L 6 3 L 6 6 L 9 6 L 9 3 Z M 9 12 L 6 12 L 6 15 L 9 15 L 9 12 Z M 9 9 L 6 9 L 6 12 L 9 12 L 9 9 Z M 18 0 L 21 0 L 21 3 L 18 3 L 18 0 Z M 15 0 L 18 0 L 18 3 L 15 3 L 15 0 Z M 18 3 L 21 3 L 21 6 L 18 6 L 18 3 Z M 15 3 L 18 3 L 18 6 L 15 6 L 15 3 Z M 12 0 L 15 0 L 15 3 L 12 3 L 12 0 Z M 18 6 L 21 6 L 21 9 L 18 9 L 18 6 Z M 15 6 L 18 6 L 18 9 L 15 9 L 15 6 Z M 15 9 L 18 9 L 18 12 L 15 12 L 15 9 Z M 12 3 L 15 3 L 15 6 L 12 6 L 12 3 Z M 12 12 L 15 12 L 15 15 L 12 15 L 12 12 Z M 12 9 L 15 9 L 15 12 L 12 12 L 12 9 Z M 12 12 L 9 12 L 9 15 L 12 15 L 12 12 Z M 12 15 L 9 15 L 9 18 L 12 18 L 12 15 Z" />
+                  <path class="core" fill="transparent" transform="translate(15 12)" d="M 3 3 L 0 3 L 0 6 L 3 6 L 3 3 Z M 6 3 L 9 3 L 9 6 L 6 6 L 6 3 Z M 6 3 L 3 3 L 3 6 L 6 6 L 6 3 Z M 6 0 L 3 0 L 3 3 L 6 3 L 6 0 Z M 6 6 L 3 6 L 3 9 L 6 9 L 6 6 Z" />
+                </g>
+                <path class="sparks" fill="var(--animation-fill-color)" d="M 36 13 L 39 13 L 39 16 L 36 16 L 36 13 Z M 27 27 L 30 27 L 30 30 L 27 30 L 27 27 Z M 18 33 L 21 33 L 21 36 L 18 36 L 18 33 Z M 9 27 L 12 27 L 12 30 L 9 30 L 9 27 Z M 24 0 L 27 0 L 27 3 L 24 3 L 24 0 Z M 33 3 L 36 3 L 36 6 L 33 6 L 33 3 Z M 3 3 L 6 3 L 6 6 L 3 6 L 3 3 Z M 12 0 L 15 0 L 15 3 L 12 3 L 12 0 Z M 0 13 L 3 13 L 3 16 L 0 16 L 0 13 Z" />
+              </svg>
+            </button>
+            <button class="button card__like-button" type="button"><span class="button__text">Like</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <h2 class="card__title">2 спринт: О тех, кто рядом</h2>
+        <div class="card__picture">
+          <img class="card__image card__image_chat" src="./images/chat.png" alt="Два компьютера обмениваются сообщениями" />
+          <span class="card__label">Тепло</span>
+        </div>
+        <div class="card__content">
+          <p>Всё это время вы были не одиноки (хотя, возможно, иногда и чувствовали, что одни против целого мира). Вас окружали одногруппники, команда сопровождения и просто близкие люди, которым можно пожаловаться, если очередной макет просто так не поддавался. Осваивать что-то новое легче, когда рядом есть единомышленники, не правда ли?</p>
+          <p>Иногда мне хватало прочитать в чате «у меня тоже так». Сразу становилось легче задать свой вопрос, даже если он казался совсем простым.</p>
+          <div class="card__actions">
+            <button class="card__icon-button" type="button" aria-label="Нравится">
+              <svg class="like-icon" xmlns="http://www.w3.org/2000/svg" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true">
+                <g class="heart">
+                  <path class="contour" fill="var(--contour-color)" transform="translate(6 6)" d="M 6 0 L 3 0 L 3 3 L 6 3 L 6 0 Z M 9 0 L 6 0 L 6 3 L 9 3 L 9 0 Z M 3 3 L 0 3 L 0 6 L 3 6 L 3 3 Z M 3 6 L 0 6 L 0 9 L 3 9 L 3 6 Z M 3 9 L 0 9 L 0 12 L 3 12 L 3 9 Z M 12 0 L 9 0 L 9 3 L 12 3 L 12 0 Z M 6 12 L 3 12 L 3 15 L 6 15 L 6 12 Z M 9 15 L 6 15 L 6 18 L 9 18 L 9 15 Z M 12 18 L 9 18 L 9 21 L 12 21 L 12 18 Z M 21 0 L 24 0 L 24 3 L 21 3 L 21 0 Z M 18 0 L 21 0 L 21 3 L 18 3 L 18 0 Z M 24 3 L 27 3 L 27 6 L 24 6 L 24 3 Z M 24 6 L 27 6 L 27 9 L 24 9 L 24 6 Z M 24 9 L 27 9 L 27 12 L 24 12 L 24 9 Z M 15 0 L 18 0 L 18 3 L 15 3 L 15 0 Z M 21 12 L 24 12 L 24 15 L 21 15 L 21 12 Z M 18 15 L 21 15 L 21 18 L 18 18 L 18 15 Z M 15 18 L 18 18 L 18 21 L 15 21 L 15 18 Z M 15 21 L 12 21 L 12 24 L 15 24 L 15 21 Z M 15 3 L 12 3 L 12 6 L 15 6 L 15 3 Z" />
+                  <path class="main-body" fill="transparent" transform="translate(9 9)" d="M 3 0 L 0 0 L 0 3 L 3 3 L 3 0 Z M 6 3 L 3 3 L 3 6 L 6 6 L 6 3 Z M 9 0 L 6 0 L 6 3 L 9 3 L 9 0 Z M 3 6 L 0 6 L 0 9 L 3 9 L 3 6 Z M 6 6 L 3 6 L 3 9 L 6 9 L 6 6 Z M 6 9 L 3 9 L 3 12 L 6 12 L 6 9 Z M 9 3 L 6 3 L 6 6 L 9 6 L 9 3 Z M 9 12 L 6 12 L 6 15 L 9 15 L 9 12 Z M 9 9 L 6 9 L 6 12 L 9 12 L 9 9 Z M 18 0 L 21 0 L 21 3 L 18 3 L 18 0 Z M 15 0 L 18 0 L 18 3 L 15 3 L 15 0 Z M 18 3 L 21 3 L 21 6 L 18 6 L 18 3 Z M 15 3 L 18 3 L 18 6 L 15 6 L 15 3 Z M 12 0 L 15 0 L 15 3 L 12 3 L 12 0 Z M 18 6 L 21 6 L 21 9 L 18 9 L 18 6 Z M 15 6 L 18 6 L 18 9 L 15 9 L 15 6 Z M 15 9 L 18 9 L 18 12 L 15 12 L 15 9 Z M 12 3 L 15 3 L 15 6 L 12 6 L 12 3 Z M 12 12 L 15 12 L 15 15 L 12 15 L 12 12 Z M 12 9 L 15 9 L 15 12 L 12 12 L 12 9 Z M 12 12 L 9 12 L 9 15 L 12 15 L 12 12 Z M 12 15 L 9 15 L 9 18 L 12 18 L 12 15 Z" />
+                  <path class="core" fill="transparent" transform="translate(15 12)" d="M 3 3 L 0 3 L 0 6 L 3 6 L 3 3 Z M 6 3 L 9 3 L 9 6 L 6 6 L 6 3 Z M 6 3 L 3 3 L 3 6 L 6 6 L 6 3 Z M 6 0 L 3 0 L 3 3 L 6 3 L 6 0 Z M 6 6 L 3 6 L 3 9 L 6 9 L 6 6 Z" />
+                </g>
+                <path class="sparks" fill="var(--animation-fill-color)" d="M 36 13 L 39 13 L 39 16 L 36 16 L 36 13 Z M 27 27 L 30 27 L 30 30 L 27 30 L 27 27 Z M 18 33 L 21 33 L 21 36 L 18 36 L 18 33 Z M 9 27 L 12 27 L 12 30 L 9 30 L 9 27 Z M 24 0 L 27 0 L 27 3 L 24 3 L 24 0 Z M 33 3 L 36 3 L 36 6 L 33 6 L 33 3 Z M 3 3 L 6 3 L 6 6 L 3 6 L 3 3 Z M 12 0 L 15 0 L 15 3 L 12 3 L 12 0 Z M 0 13 L 3 13 L 3 16 L 0 16 L 0 13 Z" />
+              </svg>
+            </button>
+            <button class="button card__like-button" type="button"><span class="button__text">Like</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <h2 class="card__title">3 спринт: Обходные стратегии</h2>
+        <div class="card__picture">
+          <img class="card__image card__image_debug" src="./images/debug.png" alt="Курсор ищет жука среди разноцветных блоков макета" />
+          <span class="card__label">Азарт</span>
+        </div>
+        <div class="card__content">
+          <p>На этом курсе вы постоянно решали разные задачи. В какой-то момент вам могло показаться, что решения просто иссякли. Значит, пришло время посмотреть на задачу под другим углом.</p>
+          <p>Однажды я обвела все блоки цветными рамками, чтобы найти лишний отступ. Страница стала похожа на витраж, зато я наконец увидела, какой контейнер занимал полэкрана.</p>
+          <div class="card__actions">
+            <button class="card__icon-button" type="button" aria-label="Нравится">
+              <svg class="like-icon" xmlns="http://www.w3.org/2000/svg" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true">
+                <g class="heart">
+                  <path class="contour" fill="var(--contour-color)" transform="translate(6 6)" d="M 6 0 L 3 0 L 3 3 L 6 3 L 6 0 Z M 9 0 L 6 0 L 6 3 L 9 3 L 9 0 Z M 3 3 L 0 3 L 0 6 L 3 6 L 3 3 Z M 3 6 L 0 6 L 0 9 L 3 9 L 3 6 Z M 3 9 L 0 9 L 0 12 L 3 12 L 3 9 Z M 12 0 L 9 0 L 9 3 L 12 3 L 12 0 Z M 6 12 L 3 12 L 3 15 L 6 15 L 6 12 Z M 9 15 L 6 15 L 6 18 L 9 18 L 9 15 Z M 12 18 L 9 18 L 9 21 L 12 21 L 12 18 Z M 21 0 L 24 0 L 24 3 L 21 3 L 21 0 Z M 18 0 L 21 0 L 21 3 L 18 3 L 18 0 Z M 24 3 L 27 3 L 27 6 L 24 6 L 24 3 Z M 24 6 L 27 6 L 27 9 L 24 9 L 24 6 Z M 24 9 L 27 9 L 27 12 L 24 12 L 24 9 Z M 15 0 L 18 0 L 18 3 L 15 3 L 15 0 Z M 21 12 L 24 12 L 24 15 L 21 15 L 21 12 Z M 18 15 L 21 15 L 21 18 L 18 18 L 18 15 Z M 15 18 L 18 18 L 18 21 L 15 21 L 15 18 Z M 15 21 L 12 21 L 12 24 L 15 24 L 15 21 Z M 15 3 L 12 3 L 12 6 L 15 6 L 15 3 Z" />
+                  <path class="main-body" fill="transparent" transform="translate(9 9)" d="M 3 0 L 0 0 L 0 3 L 3 3 L 3 0 Z M 6 3 L 3 3 L 3 6 L 6 6 L 6 3 Z M 9 0 L 6 0 L 6 3 L 9 3 L 9 0 Z M 3 6 L 0 6 L 0 9 L 3 9 L 3 6 Z M 6 6 L 3 6 L 3 9 L 6 9 L 6 6 Z M 6 9 L 3 9 L 3 12 L 6 12 L 6 9 Z M 9 3 L 6 3 L 6 6 L 9 6 L 9 3 Z M 9 12 L 6 12 L 6 15 L 9 15 L 9 12 Z M 9 9 L 6 9 L 6 12 L 9 12 L 9 9 Z M 18 0 L 21 0 L 21 3 L 18 3 L 18 0 Z M 15 0 L 18 0 L 18 3 L 15 3 L 15 0 Z M 18 3 L 21 3 L 21 6 L 18 6 L 18 3 Z M 15 3 L 18 3 L 18 6 L 15 6 L 15 3 Z M 12 0 L 15 0 L 15 3 L 12 3 L 12 0 Z M 18 6 L 21 6 L 21 9 L 18 9 L 18 6 Z M 15 6 L 18 6 L 18 9 L 15 9 L 15 6 Z M 15 9 L 18 9 L 18 12 L 15 12 L 15 9 Z M 12 3 L 15 3 L 15 6 L 12 6 L 12 3 Z M 12 12 L 15 12 L 15 15 L 12 15 L 12 12 Z M 12 9 L 15 9 L 15 12 L 12 12 L 12 9 Z M 12 12 L 9 12 L 9 15 L 12 15 L 12 12 Z M 12 15 L 9 15 L 9 18 L 12 18 L 12 15 Z" />
+                  <path class="core" fill="transparent" transform="translate(15 12)" d="M 3 3 L 0 3 L 0 6 L 3 6 L 3 3 Z M 6 3 L 9 3 L 9 6 L 6 6 L 6 3 Z M 6 3 L 3 3 L 3 6 L 6 6 L 6 3 Z M 6 0 L 3 0 L 3 3 L 6 3 L 6 0 Z M 6 6 L 3 6 L 3 9 L 6 9 L 6 6 Z" />
+                </g>
+                <path class="sparks" fill="var(--animation-fill-color)" d="M 36 13 L 39 13 L 39 16 L 36 16 L 36 13 Z M 27 27 L 30 27 L 30 30 L 27 30 L 27 27 Z M 18 33 L 21 33 L 21 36 L 18 36 L 18 33 Z M 9 27 L 12 27 L 12 30 L 9 30 L 9 27 Z M 24 0 L 27 0 L 27 3 L 24 3 L 24 0 Z M 33 3 L 36 3 L 36 6 L 33 6 L 33 3 Z M 3 3 L 6 3 L 6 6 L 3 6 L 3 3 Z M 12 0 L 15 0 L 15 3 L 12 3 L 12 0 Z M 0 13 L 3 13 L 3 16 L 0 16 L 0 13 Z" />
+              </svg>
+            </button>
+            <button class="button card__like-button" type="button"><span class="button__text">Like</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <h2 class="card__title">3 спринт: Когда опускаются руки</h2>
+        <div class="card__picture">
+          <img class="card__image card__image_pause" src="./images/pause.png" alt="Рыжий кот спит на закрытом ноутбуке у дождливого окна" />
+          <span class="card__label">Нужна пауза</span>
+        </div>
+        <div class="card__content">
+          <p>Во время учёбы часто возникает чувство, когда не знаешь, за что хвататься. Вроде и проектную пора сдавать, и задачи хочется порешать, и в теории получше разобраться, и жизнь не забыть пожить. В такие моменты очень нужна концентрация. Вспомните, откуда вы её черпали.</p>
+          <p>Если я уже в третий раз читаю одну строку и не понимаю ни слова, пора закрывать ноутбук. Перед этим оставляю себе записку, с чего начать утром. Очень благодарна себе за такие записки.</p>
+          <div class="card__actions">
+            <button class="card__icon-button" type="button" aria-label="Нравится">
+              <svg class="like-icon" xmlns="http://www.w3.org/2000/svg" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true">
+                <g class="heart">
+                  <path class="contour" fill="var(--contour-color)" transform="translate(6 6)" d="M 6 0 L 3 0 L 3 3 L 6 3 L 6 0 Z M 9 0 L 6 0 L 6 3 L 9 3 L 9 0 Z M 3 3 L 0 3 L 0 6 L 3 6 L 3 3 Z M 3 6 L 0 6 L 0 9 L 3 9 L 3 6 Z M 3 9 L 0 9 L 0 12 L 3 12 L 3 9 Z M 12 0 L 9 0 L 9 3 L 12 3 L 12 0 Z M 6 12 L 3 12 L 3 15 L 6 15 L 6 12 Z M 9 15 L 6 15 L 6 18 L 9 18 L 9 15 Z M 12 18 L 9 18 L 9 21 L 12 21 L 12 18 Z M 21 0 L 24 0 L 24 3 L 21 3 L 21 0 Z M 18 0 L 21 0 L 21 3 L 18 3 L 18 0 Z M 24 3 L 27 3 L 27 6 L 24 6 L 24 3 Z M 24 6 L 27 6 L 27 9 L 24 9 L 24 6 Z M 24 9 L 27 9 L 27 12 L 24 12 L 24 9 Z M 15 0 L 18 0 L 18 3 L 15 3 L 15 0 Z M 21 12 L 24 12 L 24 15 L 21 15 L 21 12 Z M 18 15 L 21 15 L 21 18 L 18 18 L 18 15 Z M 15 18 L 18 18 L 18 21 L 15 21 L 15 18 Z M 15 21 L 12 21 L 12 24 L 15 24 L 15 21 Z M 15 3 L 12 3 L 12 6 L 15 6 L 15 3 Z" />
+                  <path class="main-body" fill="transparent" transform="translate(9 9)" d="M 3 0 L 0 0 L 0 3 L 3 3 L 3 0 Z M 6 3 L 3 3 L 3 6 L 6 6 L 6 3 Z M 9 0 L 6 0 L 6 3 L 9 3 L 9 0 Z M 3 6 L 0 6 L 0 9 L 3 9 L 3 6 Z M 6 6 L 3 6 L 3 9 L 6 9 L 6 6 Z M 6 9 L 3 9 L 3 12 L 6 12 L 6 9 Z M 9 3 L 6 3 L 6 6 L 9 6 L 9 3 Z M 9 12 L 6 12 L 6 15 L 9 15 L 9 12 Z M 9 9 L 6 9 L 6 12 L 9 12 L 9 9 Z M 18 0 L 21 0 L 21 3 L 18 3 L 18 0 Z M 15 0 L 18 0 L 18 3 L 15 3 L 15 0 Z M 18 3 L 21 3 L 21 6 L 18 6 L 18 3 Z M 15 3 L 18 3 L 18 6 L 15 6 L 15 3 Z M 12 0 L 15 0 L 15 3 L 12 3 L 12 0 Z M 18 6 L 21 6 L 21 9 L 18 9 L 18 6 Z M 15 6 L 18 6 L 18 9 L 15 9 L 15 6 Z M 15 9 L 18 9 L 18 12 L 15 12 L 15 9 Z M 12 3 L 15 3 L 15 6 L 12 6 L 12 3 Z M 12 12 L 15 12 L 15 15 L 12 15 L 12 12 Z M 12 9 L 15 9 L 15 12 L 12 12 L 12 9 Z M 12 12 L 9 12 L 9 15 L 12 15 L 12 12 Z M 12 15 L 9 15 L 9 18 L 12 18 L 12 15 Z" />
+                  <path class="core" fill="transparent" transform="translate(15 12)" d="M 3 3 L 0 3 L 0 6 L 3 6 L 3 3 Z M 6 3 L 9 3 L 9 6 L 6 6 L 6 3 Z M 6 3 L 3 3 L 3 6 L 6 6 L 6 3 Z M 6 0 L 3 0 L 3 3 L 6 3 L 6 0 Z M 6 6 L 3 6 L 3 9 L 6 9 L 6 6 Z" />
+                </g>
+                <path class="sparks" fill="var(--animation-fill-color)" d="M 36 13 L 39 13 L 39 16 L 36 16 L 36 13 Z M 27 27 L 30 27 L 30 30 L 27 30 L 27 27 Z M 18 33 L 21 33 L 21 36 L 18 36 L 18 33 Z M 9 27 L 12 27 L 12 30 L 9 30 L 9 27 Z M 24 0 L 27 0 L 27 3 L 24 3 L 24 0 Z M 33 3 L 36 3 L 36 6 L 33 6 L 33 3 Z M 3 3 L 6 3 L 6 6 L 3 6 L 3 3 Z M 12 0 L 15 0 L 15 3 L 12 3 L 12 0 Z M 0 13 L 3 13 L 3 16 L 0 16 L 0 13 Z" />
+              </svg>
+            </button>
+            <button class="button card__like-button" type="button"><span class="button__text">Like</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <h2 class="card__title">«Сейчас я здесь»</h2>
+        <div class="card__picture">
+          <img class="card__image card__image_finish" src="./images/finish.png" alt="Красное пиксельное сердце парит над монитором на рассвете" />
+          <span class="card__label">Горжусь собой</span>
+        </div>
+        <div class="card__content">
+          <p>Сейчас вы уже очень много знаете о вёрстке. Но это только начало. Во-первых, впереди ещё много материала про «красотищу». Во-вторых, с окончанием курса учёба не заканчивается. Вёрстка — это целый мир. И этот мир постоянно меняется. Познать его полностью не получится, но это тот случай, когда важен сам процесс познания. Ведь часто путь — и есть результат.</p>
+          <p>Смотрю на эти восемь карточек и вспоминаю, как долго собиралась написать первый заголовок. А сейчас мне уже интересно, как заставить маленькое сердце под этим текстом биться.</p>
+          <div class="card__actions">
+            <button class="card__icon-button" type="button" aria-label="Нравится">
+              <svg class="like-icon" xmlns="http://www.w3.org/2000/svg" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true">
+                <g class="heart">
+                  <path class="contour" fill="var(--contour-color)" transform="translate(6 6)" d="M 6 0 L 3 0 L 3 3 L 6 3 L 6 0 Z M 9 0 L 6 0 L 6 3 L 9 3 L 9 0 Z M 3 3 L 0 3 L 0 6 L 3 6 L 3 3 Z M 3 6 L 0 6 L 0 9 L 3 9 L 3 6 Z M 3 9 L 0 9 L 0 12 L 3 12 L 3 9 Z M 12 0 L 9 0 L 9 3 L 12 3 L 12 0 Z M 6 12 L 3 12 L 3 15 L 6 15 L 6 12 Z M 9 15 L 6 15 L 6 18 L 9 18 L 9 15 Z M 12 18 L 9 18 L 9 21 L 12 21 L 12 18 Z M 21 0 L 24 0 L 24 3 L 21 3 L 21 0 Z M 18 0 L 21 0 L 21 3 L 18 3 L 18 0 Z M 24 3 L 27 3 L 27 6 L 24 6 L 24 3 Z M 24 6 L 27 6 L 27 9 L 24 9 L 24 6 Z M 24 9 L 27 9 L 27 12 L 24 12 L 24 9 Z M 15 0 L 18 0 L 18 3 L 15 3 L 15 0 Z M 21 12 L 24 12 L 24 15 L 21 15 L 21 12 Z M 18 15 L 21 15 L 21 18 L 18 18 L 18 15 Z M 15 18 L 18 18 L 18 21 L 15 21 L 15 18 Z M 15 21 L 12 21 L 12 24 L 15 24 L 15 21 Z M 15 3 L 12 3 L 12 6 L 15 6 L 15 3 Z" />
+                  <path class="main-body" fill="transparent" transform="translate(9 9)" d="M 3 0 L 0 0 L 0 3 L 3 3 L 3 0 Z M 6 3 L 3 3 L 3 6 L 6 6 L 6 3 Z M 9 0 L 6 0 L 6 3 L 9 3 L 9 0 Z M 3 6 L 0 6 L 0 9 L 3 9 L 3 6 Z M 6 6 L 3 6 L 3 9 L 6 9 L 6 6 Z M 6 9 L 3 9 L 3 12 L 6 12 L 6 9 Z M 9 3 L 6 3 L 6 6 L 9 6 L 9 3 Z M 9 12 L 6 12 L 6 15 L 9 15 L 9 12 Z M 9 9 L 6 9 L 6 12 L 9 12 L 9 9 Z M 18 0 L 21 0 L 21 3 L 18 3 L 18 0 Z M 15 0 L 18 0 L 18 3 L 15 3 L 15 0 Z M 18 3 L 21 3 L 21 6 L 18 6 L 18 3 Z M 15 3 L 18 3 L 18 6 L 15 6 L 15 3 Z M 12 0 L 15 0 L 15 3 L 12 3 L 12 0 Z M 18 6 L 21 6 L 21 9 L 18 9 L 18 6 Z M 15 6 L 18 6 L 18 9 L 15 9 L 15 6 Z M 15 9 L 18 9 L 18 12 L 15 12 L 15 9 Z M 12 3 L 15 3 L 15 6 L 12 6 L 12 3 Z M 12 12 L 15 12 L 15 15 L 12 15 L 12 12 Z M 12 9 L 15 9 L 15 12 L 12 12 L 12 9 Z M 12 12 L 9 12 L 9 15 L 12 15 L 12 12 Z M 12 15 L 9 15 L 9 18 L 12 18 L 12 15 Z" />
+                  <path class="core" fill="transparent" transform="translate(15 12)" d="M 3 3 L 0 3 L 0 6 L 3 6 L 3 3 Z M 6 3 L 9 3 L 9 6 L 6 6 L 6 3 Z M 6 3 L 3 3 L 3 6 L 6 6 L 6 3 Z M 6 0 L 3 0 L 3 3 L 6 3 L 6 0 Z M 6 6 L 3 6 L 3 9 L 6 9 L 6 6 Z" />
+                </g>
+                <path class="sparks" fill="var(--animation-fill-color)" d="M 36 13 L 39 13 L 39 16 L 36 16 L 36 13 Z M 27 27 L 30 27 L 30 30 L 27 30 L 27 27 Z M 18 33 L 21 33 L 21 36 L 18 36 L 18 33 Z M 9 27 L 12 27 L 12 30 L 9 30 L 9 27 Z M 24 0 L 27 0 L 27 3 L 24 3 L 24 0 Z M 33 3 L 36 3 L 36 6 L 33 6 L 33 3 Z M 3 3 L 6 3 L 6 6 L 3 6 L 3 3 Z M 12 0 L 15 0 L 15 3 L 12 3 L 12 0 Z M 0 13 L 3 13 L 3 16 L 0 16 L 0 13 Z" />
+              </svg>
+            </button>
+            <button class="button card__like-button" type="button"><span class="button__text">Like</span></button>
+          </div>
+        </div>
+      </article>
+      <button class="button save-button" type="button" aria-haspopup="dialog" aria-controls="save-dialog">
+        <svg class="save-button__icon" width="21" height="21" aria-hidden="true"><use href="./svg/floppy.svg#floppy" /></svg>
+        <span class="button__text">Сохранить на память</span>
+      </button>
+    </main>
+    <dialog class="save-dialog" id="save-dialog" aria-labelledby="save-dialog-title">
+      <svg width="39" height="39" aria-hidden="true">
+        <use href="./svg/floppy.svg#floppy" />
+      </svg>
+      <p id="save-dialog-title">Вставьте дискету, чтобы продолжить</p>
+      <form class="save-dialog__form" method="dialog">
+        <button class="button save-dialog__button" type="submit">
+          <span class="button__text">ОК</span>
+        </button>
+      </form>
+    </dialog>
     <script src="./scripts/like.js"></script>
+    <script src="./scripts/dialog.js"></script>
   </body>
 </html>
